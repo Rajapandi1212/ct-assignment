@@ -12,6 +12,7 @@ const envSchema = z.object({
   CTP_AUTH_URL: z.string().url(),
   CTP_API_URL: z.string().url(),
   CTP_SCOPES: z.string(),
+  CTP_CHECKOUT_APPLICATION_KEY: z.string(),
   JWT_SECRET_KEY: z.string(),
   SESSION_KEY: z.string(),
   SESSION_EXPIRE_TIME: z.string().default('60'), // minutes
